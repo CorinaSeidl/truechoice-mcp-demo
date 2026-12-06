@@ -2,6 +2,8 @@
 
 A standalone TypeScript MCP portfolio demo built around the product lookup and structured search pattern from TrueChoice Index. The public demo uses two fictional products and runs over local stdio. It contains synthetic evidence and no production integrations.
 
+[Browse Corina Seidl’s technical portfolio](portfolio/README.md) for the Pipeline, Platform, Execution Control Plane, and Domain Health API.
+
 ## Run the protocol walkthrough
 
 Run with Node.js 22 or newer.
