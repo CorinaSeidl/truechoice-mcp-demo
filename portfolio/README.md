@@ -1,5 +1,7 @@
 # Corina Seidl | Technical portfolio
 
+[The technical portfolio now lives in its own repository](https://github.com/CorinaSeidl/technical-portfolio). This copy preserves links to the earlier portfolio and samples.
+
 I build systems that make evidence, approvals, and execution traceable. These projects show the API, data contracts, and workflow controls behind that work.
 
 | Project | What to review |
