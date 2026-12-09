@@ -4,6 +4,12 @@ A standalone TypeScript MCP portfolio demo built around the product lookup and s
 
 [Browse Corina Seidl’s technical portfolio](https://github.com/CorinaSeidl/technical-portfolio) for the Pipeline, Platform, Execution Control Plane, and Domain Health API.
 
+## See the server in action
+
+The test client asks for a synthetic oat product by SKU. The server returns the measurement, its source page and lot scope, and a gap in coverage. The same run shows the structured error for a missing SKU.
+
+![Excerpt from an actual TrueChoice MCP protocol test run showing source-linked evidence, a coverage gap, and the missing-SKU error](https://raw.githubusercontent.com/CorinaSeidl/technical-portfolio/main/assets/mcp-server-in-action.png)
+
 ## Run the protocol walkthrough
 
 Run with Node.js 22 or newer.
